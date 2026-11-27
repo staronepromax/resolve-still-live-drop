@@ -54,6 +54,5 @@
 - **GitHub 仓库**：[https://github.com/staronepromax/resolve-still-live-drop](https://github.com/staronepromax/resolve-still-live-drop)
 - **B站主页**：[https://space.bilibili.com/266903728](https://space.bilibili.com/266903728)
 - **小红书主页**：[https://xhslink.cn/o/2f60vrvqXfY](https://xhslink.cn/o/2f60vrvqXfY)
-- **微信**：`G77712356`
 
 本项目基于 [MIT License](LICENSE) 开源，欢迎 Star、Fork 与反馈建议！
