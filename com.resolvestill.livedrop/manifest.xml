@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BlackmagicDesign>
+    <Plugin>
+        <Id>com.resolvestill.livedrop</Id>
+        <Name>Resolve Still Live Drop</Name>
+        <Version>1.3.0</Version>
+        <Description>Real-time Gallery Still exporter with native cross-platform Drag &amp; Drop and auto clipboard copy.</Description>
+        <FilePath>main.js</FilePath>
+    </Plugin>
+</BlackmagicDesign>

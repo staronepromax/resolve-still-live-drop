@@ -1,0 +1,11 @@
+{
+  "name": "resolve-still-live-drop",
+  "version": "1.3.0",
+  "description": "DaVinci Resolve Workflow Integration Plugin for real-time Gallery Still export and cross-platform Drag & Drop.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "Resolve Still Live Drop",
+  "license": "MIT"
+}
